@@ -35,5 +35,3 @@ bin:
   tex-ls: "{{source.asset.bin}}"
 share:
   tex-ls/LICENSE: LICENSE
-  tex-ls/unicode-math.LICENSE: unicode-math.LICENSE
-  tex-ls/unicode-math.NOTICE: unicode-math.NOTICE
